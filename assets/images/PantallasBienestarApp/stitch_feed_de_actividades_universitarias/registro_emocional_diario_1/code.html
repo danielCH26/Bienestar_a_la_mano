@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Registro de Emociones</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1173d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 1,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col justify-between">
+<div>
+<header class="flex items-center p-4">
+<button class="flex size-10 items-center justify-center rounded-full text-slate-700 dark:text-slate-200">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold text-slate-900 dark:text-white pr-10">Registro de Emociones</h1>
+</header>
+<main class="px-4">
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">¿Cómo te sientes hoy?</h2>
+<fieldset>
+<legend class="sr-only">Selecciona tu estado de ánimo</legend>
+<div class="grid grid-cols-3 gap-4">
+<label class="group relative cursor-pointer text-center">
+<input class="peer sr-only" name="mood" type="radio"/>
+<div class="flex flex-col items-center justify-center rounded-xl bg-slate-100 dark:bg-slate-800 p-4 transition-all duration-200 peer-checked:bg-primary peer-checked:text-white">
+<span class="text-4xl mb-2">😄</span>
+<span class="font-medium text-sm text-slate-700 dark:text-slate-300 group-peer-checked:text-white">Feliz</span>
+</div>
+</label>
+<label class="group relative cursor-pointer text-center">
+<input class="peer sr-only" name="mood" type="radio"/>
+<div class="flex flex-col items-center justify-center rounded-xl bg-slate-100 dark:bg-slate-800 p-4 transition-all duration-200 peer-checked:bg-primary peer-checked:text-white">
+<span class="text-4xl mb-2">😢</span>
+<span class="font-medium text-sm text-slate-700 dark:text-slate-300 group-peer-checked:text-white">Triste</span>
+</div>
+</label>
+<label class="group relative cursor-pointer text-center">
+<input class="peer sr-only" name="mood" type="radio"/>
+<div class="flex flex-col items-center justify-center rounded-xl bg-slate-100 dark:bg-slate-800 p-4 transition-all duration-200 peer-checked:bg-primary peer-checked:text-white">
+<span class="text-4xl mb-2">😟</span>
+<span class="font-medium text-sm text-slate-700 dark:text-slate-300 group-peer-checked:text-white">Ansioso</span>
+</div>
+</label>
+<label class="group relative cursor-pointer text-center">
+<input class="peer sr-only" name="mood" type="radio"/>
+<div class="flex flex-col items-center justify-center rounded-xl bg-slate-100 dark:bg-slate-800 p-4 transition-all duration-200 peer-checked:bg-primary peer-checked:text-white">
+<span class="text-4xl mb-2">😌</span>
+<span class="font-medium text-sm text-slate-700 dark:text-slate-300 group-peer-checked:text-white">Calmado</span>
+</div>
+</label>
+<label class="group relative cursor-pointer text-center">
+<input class="peer sr-only" name="mood" type="radio"/>
+<div class="flex flex-col items-center justify-center rounded-xl bg-slate-100 dark:bg-slate-800 p-4 transition-all duration-200 peer-checked:bg-primary peer-checked:text-white">
+<span class="text-4xl mb-2">😠</span>
+<span class="font-medium text-sm text-slate-700 dark:text-slate-300 group-peer-checked:text-white">Enojado</span>
+</div>
+</label>
+<label class="group relative cursor-pointer text-center">
+<input class="peer sr-only" name="mood" type="radio"/>
+<div class="flex flex-col items-center justify-center rounded-xl bg-slate-100 dark:bg-slate-800 p-4 transition-all duration-200 peer-checked:bg-primary peer-checked:text-white">
+<span class="text-4xl mb-2">😴</span>
+<span class="font-medium text-sm text-slate-700 dark:text-slate-300 group-peer-checked:text-white">Cansado</span>
+</div>
+</label>
+</div>
+</fieldset>
+<div class="mt-8">
+<label class="block text-base font-medium text-slate-700 dark:text-slate-300 mb-2" for="notes">Añade una nota</label>
+<textarea class="form-textarea w-full rounded-lg border-slate-300 dark:border-slate-600 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-slate-500 focus:border-primary focus:ring-primary" id="notes" name="notes" placeholder="¿Algo que quieras añadir sobre tu día?" rows="4"></textarea>
+</div>
+</main>
+</div>
+<div class="sticky bottom-0 p-4 bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800">
+<div class="flex flex-col gap-4">
+<button class="w-full h-12 rounded-lg bg-primary text-white text-base font-bold flex items-center justify-center">
+                    Guardar Registro
+                </button>
+<button class="w-full text-center text-primary font-semibold">
+                    Ver historial de registros
+                </button>
+</div>
+</div>
+</div>
+
+
+</body></html>

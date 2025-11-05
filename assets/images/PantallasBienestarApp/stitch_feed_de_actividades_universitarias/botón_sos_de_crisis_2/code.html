@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SOS Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1173d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .sos-button {
+            width: 200px;
+            height: 200px;
+            box-shadow: 0 0 0 0 rgba(17, 115, 212, 1);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(17, 115, 212, 0.7);
+            }
+            70% {
+                transform: scale(1);
+                box-shadow: 0 0 0 40px rgba(17, 115, 212, 0);
+            }
+            100% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(17, 115, 212, 0);
+            }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-gray-100">
+<div class="flex flex-col h-screen justify-between">
+<header class="flex items-center p-4">
+<button class="p-2 rounded-full hover:bg-primary/10">
+<span class="material-symbols-outlined text-gray-800 dark:text-gray-200">arrow_back_ios_new</span>
+</button>
+<h1 class="flex-1 text-center font-bold text-lg text-gray-900 dark:text-gray-50">SOS</h1>
+<div class="w-10"></div>
+</header>
+<main class="flex-grow flex flex-col items-center justify-center text-center px-6 space-y-8">
+<p class="text-gray-600 dark:text-gray-400 max-w-sm">
+                En caso de crisis o emergencia, presiona el botón SOS para contactar inmediatamente con un psicólogo disponible.
+            </p>
+<button class="sos-button flex items-center justify-center bg-primary rounded-full text-white font-bold text-4xl tracking-wider">
+                SOS
+            </button>
+<div class="text-center text-gray-500 dark:text-gray-400 pt-8">
+<p class="font-semibold">Al presionar el botón:</p>
+<ol class="list-decimal list-inside mt-2 space-y-1 text-sm">
+<li>Se te conectará con un profesional.</li>
+<li>La sesión es confidencial y segura.</li>
+<li>Recibirás apoyo inmediato.</li>
+</ol>
+</div>
+</main>
+<footer class="bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-primary/20 dark:border-primary/30">
+<nav class="flex justify-around items-center h-20 px-2">
+<a class="flex flex-col items-center gap-1 text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">cottage</span>
+<span class="text-xs">Feed</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-xs">Citas</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">help_outline</span>
+<span class="text-xs">Ayudas</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">monitoring</span>
+<span class="text-xs">Seguimiento</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary dark:text-primary" href="#">
+<div class="bg-primary/20 dark:bg-primary/30 p-3 rounded-full">
+<span class="material-symbols-outlined text-primary">sos</span>
+</div>
+<span class="text-xs font-bold">SOS</span>
+</a>
+</nav>
+<div class="h-safe-area-bottom"></div>
+</footer>
+</div>
+
+</body></html>

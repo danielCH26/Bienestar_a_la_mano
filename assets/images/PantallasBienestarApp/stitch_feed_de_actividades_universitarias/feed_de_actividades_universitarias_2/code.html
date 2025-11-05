@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1173d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Manrope"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col h-screen">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center justify-between p-4 border-b border-white/10 dark:border-white/10">
+<h1 class="flex-1 text-lg font-bold text-center text-black dark:text-white">Feed</h1>
+<button class="p-2 text-black rounded-full dark:text-white hover:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined">
+            settings
+          </span>
+</button>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto">
+<div class="py-4 space-y-6">
+<div class="px-4">
+<div class="overflow-hidden bg-white/5 dark:bg-white/5 rounded-xl">
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-video" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAY3eJw15bOVOQ2AK6alOZAhsnhsTpLgR8dxexIAGLTdQMWFOEwjPUi1KXFlzxyrw4gaLTvfqQqfNBl7ZrgoaKJU4hZBM2N138nx8nRuVKWCsSD-OSBPytlvpusEIMuWAxWC0IS5d5ZRBIKAwf6HpcDujXWyYmVApWKB3__qPfA0Kz-Kw2_5xXesrzGuSVLIGVKsUjSI-L3TdyKeE8wh7CvJXirosL4oUKU-CcN3I6XCRL4puG6wb9A8swManwSEgyci_zBvZTtdb8");'></div>
+<div class="p-4">
+<h2 class="text-lg font-bold text-black dark:text-white">Taller de Mindfulness</h2>
+<p class="mt-1 text-sm text-black/60 dark:text-white/60">Aprende técnicas de relajación y atención plena para reducir el estrés y mejorar tu bienestar emocional.</p>
+<p class="mt-2 text-xs text-black/40 dark:text-white/40">12 de julio, 16:00 - 18:00</p>
+</div>
+<div class="grid grid-cols-4 border-t border-white/10 dark:border-white/10">
+<button class="flex flex-col items-center gap-1 py-3 text-sm font-medium text-center text-black dark:text-white hover:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined">event_available</span>
+<span>Registrarme</span>
+</button>
+<button class="flex flex-col items-center gap-1 py-3 text-sm font-medium text-center text-black dark:text-white hover:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span>Comentar</span>
+</button>
+<button class="flex flex-col items-center gap-1 py-3 text-sm font-medium text-center text-black dark:text-white hover:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined">favorite</span>
+<span>Me gusta</span>
+</button>
+<button class="flex flex-col items-center gap-1 py-3 text-sm font-medium text-center text-black dark:text-white hover:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined">bookmark</span>
+<span>Guardar</span>
+</button>
+</div>
+</div>
+</div>
+<div class="px-4">
+<div class="overflow-hidden bg-white/5 dark:bg-white/5 rounded-xl">
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-video" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDANsGa1HXl0zhRCT6P3m7htoMg9UB9Q9WwNeYbUi6eKd_5IXUZXu24YX_6eisOSiiP0MguxLIHQ9PIM0egWqtUWQErG-JMHKDJCRh8BuZFqDjMOToRXDBEQta8GR2OV6sd6gdgg4EzInHubA8vUil70cTWza3MuH9OS7tsU0jjy8HezDeZqqNiUePb-6_KoiasBX3k7zalDwE8i5KOABNOD2AXGr3qlHOPp50l0fQf5BLHYEIGue_GGNnrjLrjTe3GpsIXuCyW8vQ");'></div>
+<div class="p-4">
+<h2 class="text-lg font-bold text-black dark:text-white">Grupo de Estudio de Matemáticas</h2>
+<p class="mt-1 text-sm text-black/60 dark:text-white/60">Un espacio colaborativo para resolver dudas, practicar ejercicios y prepararse para los exámenes de matemáticas.</p>
+<p class="mt-2 text-xs text-black/40 dark:text-white/40">15 de julio, 10:00 - 12:00</p>
+</div>
+<div class="grid grid-cols-4 border-t border-white/10 dark:border-white/10">
+<button class="flex flex-col items-center gap-1 py-3 text-sm font-medium text-center text-black dark:text-white hover:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined">event_available</span>
+<span>Registrarme</span>
+</button>
+<button class="flex flex-col items-center gap-1 py-3 text-sm font-medium text-center text-black dark:text-white hover:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span>Comentar</span>
+</button>
+<button class="flex flex-col items-center gap-1 py-3 text-sm font-medium text-center text-black dark:text-white hover:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined">favorite</span>
+<span>Me gusta</span>
+</button>
+<button class="flex flex-col items-center gap-1 py-3 text-sm font-medium text-center text-black dark:text-white hover:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined">bookmark</span>
+<span>Guardar</span>
+</button>
+</div>
+</div>
+</div>
+<div class="px-4">
+<div class="overflow-hidden bg-white/5 dark:bg-white/5 rounded-xl">
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-video" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBwSsqvWNF5JdRRFRwMiLsB7gx8HHeXcAgxpcHnQ7sTLftnhsPSuY9GSgZEi8rU5-ag6Rl-2qNeDwshwWkUS0afJVQReEbjua92Xr24aN9obbV4-EFm26ETG6VcovkdYNElFJa5ID9ciVdNVmQbXK2i2cz7u5FPoEJTb4waMnnx38q8YiuJ95u9hKj0cPHC6s6dBpXT25N4hXTqip42zURBGWUVZ4E8hJ1xMG3WJsuf3g7ouSZmOs3l5JF-4pu5lbxZVVHpNJshGLw");'></div>
+<div class="p-4">
+<h2 class="text-lg font-bold text-black dark:text-white">Club de Lectura: 'Cien Años de Soledad'</h2>
+<p class="mt-1 text-sm text-black/60 dark:text-white/60">Discutiremos la obra maestra de Gabriel García Márquez, explorando sus temas, personajes y estilo narrativo.</p>
+<p class="mt-2 text-xs text-black/40 dark:text-white/40">18 de julio, 14:00 - 16:00</p>
+</div>
+<div class="grid grid-cols-4 border-t border-white/10 dark:border-white/10">
+<button class="flex flex-col items-center gap-1 py-3 text-sm font-medium text-center text-black dark:text-white hover:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined">event_available</span>
+<span>Registrarme</span>
+</button>
+<button class="flex flex-col items-center gap-1 py-3 text-sm font-medium text-center text-black dark:text-white hover:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span>Comentar</span>
+</button>
+<button class="flex flex-col items-center gap-1 py-3 text-sm font-medium text-center text-black dark:text-white hover:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined">favorite</span>
+<span>Me gusta</span>
+</button>
+<button class="flex flex-col items-center gap-1 py-3 text-sm font-medium text-center text-black dark:text-white hover:bg-primary/20 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined">bookmark</span>
+<span>Guardar</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<nav class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-white/10 dark:border-white/10">
+<div class="flex justify-around px-2 pt-2 pb-4">
+<a class="flex flex-col items-center w-1/5 gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Feed</span>
+</a>
+<a class="flex flex-col items-center w-1/5 gap-1 text-black/60 dark:text-white/60 hover:text-primary" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="text-xs font-medium">Citas</span>
+</a>
+<a class="flex flex-col items-center w-1/5 gap-1 text-black/60 dark:text-white/60 hover:text-primary" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="text-xs font-medium">Ayudas</span>
+</a>
+<a class="flex flex-col items-center w-1/5 gap-1 text-black/60 dark:text-white/60 hover:text-primary" href="#">
+<span class="material-symbols-outlined">show_chart</span>
+<span class="text-xs font-medium">Seguimiento</span>
+</a>
+<a class="flex flex-col items-center w-1/5 gap-1 text-black/60 dark:text-white/60 hover:text-primary" href="#">
+<span class="material-symbols-outlined">sos</span>
+<span class="text-xs font-medium">SOS</span>
+</a>
+</div>
+</nav>
+</div>
+
+</body></html>

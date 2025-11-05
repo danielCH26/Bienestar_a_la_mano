@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3B82F6",
+                        "background-light": "#F9FAFB",
+                        "background-dark": "#111827",
+                        "card-dark": "#1F2937",
+                        "text-light": "#F9FAFB",
+                        "text-dark": "#1F2937",
+                        "text-secondary-dark": "#9CA3AF"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        };
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                "FILL" 0,
+                "wght" 300,
+                "GRAD" 0,
+                "opsz" 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings:
+                "FILL" 1,
+                "wght" 400,
+                "GRAD" 0,
+                "opsz" 24;
+        }
+    </style>
+<style>
+        body {
+            min-height: 100dvh;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display text-text-light">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<main class="flex-grow pb-32">
+<header class="p-6">
+<h1 class="text-3xl font-bold">Ayudas Económicas</h1>
+</header>
+<div class="px-6 pb-6">
+<div class="relative">
+<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4">
+<span class="material-symbols-outlined text-text-secondary-dark">search</span>
+</div>
+<input class="w-full rounded-full border-none bg-card-dark py-3 pl-12 pr-4 text-text-light placeholder-text-secondary-dark focus:ring-2 focus:ring-primary" placeholder="Buscar ayudas" type="text"/>
+</div>
+</div>
+<div class="space-y-4 px-6">
+<div class="rounded-xl bg-card-dark p-5">
+<h2 class="text-lg font-semibold">Beca de Excelencia</h2>
+<p class="mt-2 text-sm text-text-secondary-dark">Beca para estudiantes con excelencia académica. Apoyo completo durante la carrera.</p>
+<button class="mt-4 w-full rounded-full bg-primary py-3 text-sm font-semibold text-white transition-colors hover:bg-primary/90">Iniciar solicitud</button>
+</div>
+<div class="rounded-xl bg-card-dark p-5">
+<h2 class="text-lg font-semibold">Préstamo Estudiantil</h2>
+<p class="mt-2 text-sm text-text-secondary-dark">Préstamo educativo con tasas de interés bajas y plazos flexibles de pago.</p>
+<button class="mt-4 w-full rounded-full bg-primary/20 py-3 text-sm font-semibold text-primary transition-colors hover:bg-primary/30">Más detalles</button>
+</div>
+<div class="rounded-xl bg-card-dark p-5">
+<h2 class="text-lg font-semibold">Fondo de Apoyo</h2>
+<p class="mt-2 text-sm text-text-secondary-dark">Ayuda económica para estudiantes con dificultades financieras comprobadas.</p>
+<button class="mt-4 w-full rounded-full bg-primary py-3 text-sm font-semibold text-white transition-colors hover:bg-primary/90">Iniciar solicitud</button>
+</div>
+<div class="rounded-xl bg-card-dark p-5">
+<h2 class="text-lg font-semibold">Beca de Investigación</h2>
+<p class="mt-2 text-sm text-text-secondary-dark">Beca para estudiantes de posgrado que desarrollen proyectos de investigación.</p>
+<button class="mt-4 w-full rounded-full bg-primary/20 py-3 text-sm font-semibold text-primary transition-colors hover:bg-primary/30">Más detalles</button>
+</div>
+</div>
+</main>
+<div class="fixed bottom-4 left-1/2 -translate-x-1/2 w-[95%] max-w-lg z-50">
+<nav class="flex justify-around items-center rounded-full bg-card-dark/80 backdrop-blur-lg p-3 shadow-2xl shadow-black/30">
+<a class="flex flex-col items-center justify-center gap-1 text-text-secondary-dark transition-colors hover:text-text-light" href="#">
+<span class="material-symbols-outlined">space_dashboard</span>
+<span class="text-[10px] font-medium">Feed</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-secondary-dark transition-colors hover:text-text-light" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="text-[10px] font-medium">Citas</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill">volunteer_activism</span>
+<span class="text-[10px] font-bold">Ayudas</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-secondary-dark transition-colors hover:text-text-light" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-medium">Seguimiento</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-secondary-dark transition-colors hover:text-text-light" href="#">
+<span class="material-symbols-outlined">sos</span>
+<span class="text-[10px] font-medium">SOS</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-secondary-dark transition-colors hover:text-text-light" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Perfil</span>
+</a>
+</nav>
+</div>
+</div>
+
+</body></html>

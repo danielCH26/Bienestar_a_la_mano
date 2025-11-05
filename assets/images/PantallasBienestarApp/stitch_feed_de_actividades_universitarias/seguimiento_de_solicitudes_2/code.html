@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Seguimiento de Solicitudes</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#6366F1",
+              "background-dark": "#121212",
+              "surface-dark": "#1E1E1E",
+              "on-surface-dark": "#E0E0E0",
+              "on-surface-variant-dark": "#9E9E9E",
+            },
+            fontFamily: {
+              display: ["Manrope", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "0.75rem",
+              xl: "1rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24;
+      }
+      .material-symbols-outlined.filled {
+        font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display text-on-surface-dark">
+<div class="relative min-h-screen">
+<main class="px-6 pt-12 pb-32">
+<h1 class="text-3xl font-bold">Seguimiento</h1>
+<div class="mt-8 space-y-4">
+<div class="rounded-xl bg-surface-dark p-4">
+<div class="flex items-start gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-blue-500/10">
+<span class="material-symbols-outlined text-blue-400">psychology</span>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-on-surface-dark">Apoyo Psicológico</p>
+<p class="text-sm text-on-surface-variant-dark">Solicitud en revisión</p>
+</div>
+<span class="text-sm font-medium text-blue-400">En Proceso</span>
+</div>
+<div class="mt-4 flex items-center justify-between text-sm text-on-surface-variant-dark">
+<span>ID: #PS200724</span>
+<span>20/07/2024</span>
+</div>
+</div>
+<div class="rounded-xl bg-surface-dark p-4 ring-1 ring-yellow-500/50">
+<div class="flex items-start gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-yellow-500/10">
+<span class="material-symbols-outlined text-yellow-400">paid</span>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-on-surface-dark">Beca Económica</p>
+<p class="text-sm text-yellow-400">Subsanar documentos</p>
+</div>
+<div class="relative">
+<span class="text-sm font-medium text-yellow-400">Acción Requerida</span>
+<span class="absolute -right-2 -top-1 flex h-3 w-3">
+<span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-yellow-400 opacity-75"></span>
+<span class="relative inline-flex h-3 w-3 rounded-full bg-yellow-500"></span>
+</span>
+</div>
+</div>
+<div class="mt-4 flex items-center justify-between text-sm text-on-surface-variant-dark">
+<span>ID: #BE150724</span>
+<span>15/07/2024</span>
+</div>
+</div>
+<div class="rounded-xl bg-surface-dark p-4">
+<div class="flex items-start gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-green-500/10">
+<span class="material-symbols-outlined text-green-400">check_circle</span>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-on-surface-dark">Apoyo Psicológico</p>
+<p class="text-sm text-on-surface-variant-dark">Cita agendada</p>
+</div>
+<span class="text-sm font-medium text-green-400">Aprobado</span>
+</div>
+<div class="mt-4 flex items-center justify-between text-sm text-on-surface-variant-dark">
+<span>ID: #PS100724</span>
+<span>10/07/2024</span>
+</div>
+</div>
+<div class="rounded-xl bg-surface-dark p-4">
+<div class="flex items-start gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-red-500/10">
+<span class="material-symbols-outlined text-red-400">cancel</span>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-on-surface-dark">Beca de Manutención</p>
+<p class="text-sm text-on-surface-variant-dark">Información inconsistente</p>
+</div>
+<span class="text-sm font-medium text-red-400">Rechazado</span>
+</div>
+<div class="mt-4 flex items-center justify-between text-sm text-on-surface-variant-dark">
+<span>ID: #BM050724</span>
+<span>05/07/2024</span>
+</div>
+</div>
+</div>
+</main>
+<footer class="fixed inset-x-0 bottom-4 z-50 px-6">
+<nav class="flex h-20 items-center justify-between rounded-full bg-surface-dark/80 p-3 shadow-lg backdrop-blur-md">
+<a class="flex flex-col items-center gap-1 text-on-surface-variant-dark" href="#">
+<span class="material-symbols-outlined">space_dashboard</span>
+<span class="text-xs font-medium">Feed</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant-dark" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-xs font-medium">Citas</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant-dark" href="#">
+<span class="material-symbols-outlined">savings</span>
+<span class="text-xs font-medium">Ayudas</span>
+</a>
+<a class="flex h-full flex-col items-center justify-center gap-1 rounded-full bg-primary px-4 text-white" href="#">
+<span class="material-symbols-outlined filled">receipt_long</span>
+<span class="text-xs font-bold">Seguimiento</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant-dark" href="#">
+<span class="material-symbols-outlined">sos</span>
+<span class="text-xs font-medium">SOS</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant-dark" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Perfil</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>

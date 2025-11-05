@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#3B82F6",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+            "card-dark": "#1A242E",
+          },
+          fontFamily: {
+            "display": ["Manrope"]
+          },
+          borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 300,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display text-white">
+<div class="flex flex-col h-screen">
+<header class="sticky top-0 z-20 bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center justify-between p-4">
+<h1 class="text-xl font-bold">Feed</h1>
+<button class="p-2 rounded-full hover:bg-white/10">
+<span class="material-symbols-outlined">
+            search
+          </span>
+</button>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto pb-28">
+<div class="py-4 space-y-8">
+<div class="px-4">
+<div class="overflow-hidden bg-card-dark rounded-xl">
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-video" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAY3eJw15bOVOQ2AK6alOZAhsnhsTpLgR8dxexIAGLTdQMWFOEwjPUi1KXFlzxyrw4gaLTvfqQqfNBl7ZrgoaKJU4hZBM2N138nx8nRuVKWCsSD-OSBPytlvpusEIMuWAxWC0IS5d5ZRBIKAwf6HpcDujXWyYmVApWKB3__qPfA0Kz-Kw2_5xXesrzGuSVLIGVKsUjSI-L3TdyKeE8wh7CvJXirosL4oUKU-CcN3I6XCRL4puG6wb9A8swManwSEgyci_zBvZTtdb8");'></div>
+<div class="p-4">
+<h2 class="text-lg font-bold">Taller de Mindfulness</h2>
+<p class="mt-2 text-sm text-white/70">Aprende técnicas de relajación y atención plena para reducir el estrés y mejorar tu bienestar emocional.</p>
+<p class="mt-2 text-xs text-white/50">12 de julio, 16:00 - 18:00</p>
+<div class="flex items-center justify-end gap-2 mt-4">
+<button class="p-2 rounded-full hover:bg-white/10">
+<span class="material-symbols-outlined">favorite_border</span>
+</button>
+<button class="p-2 rounded-full hover:bg-white/10">
+<span class="material-symbols-outlined">chat_bubble_outline</span>
+</button>
+<button class="p-2 rounded-full hover:bg-white/10">
+<span class="material-symbols-outlined">bookmark_border</span>
+</button>
+<button class="px-4 py-2 text-sm font-semibold text-white rounded-full bg-primary hover:bg-primary/90">
+                Registrarme
+              </button>
+</div>
+</div>
+</div>
+</div>
+<div class="px-4">
+<div class="overflow-hidden bg-card-dark rounded-xl">
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-video" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDANsGa1HXl0zhRCT6P3m7htoMg9UB9Q9WwNeYbUi6eKd_5IXUZXu24YX_6eisOSiiP0MguxLIHQ9PIM0egWqtUWQErG-JMHKDJCRh8BuZFqDjMOToRXDBEQta8GR2OV6sd6gdgg4EzInHubA8vUil70cTWza3MuH9OS7tsU0jjy8HezDeZqqNiUePb-6_KoiasBX3k7zalDwE8i5KOABNOD2AXGr3qlHOPp50l0fQf5BLHYEIGue_GGNnrjLrjTe3GpsIXuCyW8vQ");'></div>
+<div class="p-4">
+<h2 class="text-lg font-bold">Grupo de Estudio de Matemáticas</h2>
+<p class="mt-2 text-sm text-white/70">Un espacio colaborativo para resolver dudas, practicar ejercicios y prepararse para los exámenes de matemáticas.</p>
+<p class="mt-2 text-xs text-white/50">15 de julio, 10:00 - 12:00</p>
+<div class="flex items-center justify-end gap-2 mt-4">
+<button class="p-2 rounded-full hover:bg-white/10">
+<span class="material-symbols-outlined">favorite_border</span>
+</button>
+<button class="p-2 rounded-full hover:bg-white/10">
+<span class="material-symbols-outlined">chat_bubble_outline</span>
+</button>
+<button class="p-2 rounded-full hover:bg-white/10">
+<span class="material-symbols-outlined">bookmark_border</span>
+</button>
+<button class="px-4 py-2 text-sm font-semibold text-white rounded-full bg-primary hover:bg-primary/90">
+                Registrarme
+              </button>
+</div>
+</div>
+</div>
+</div>
+<div class="px-4">
+<div class="overflow-hidden bg-card-dark rounded-xl">
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-video" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBwSsqvWNF5JdRRFRwMiLsB7gx8HHeXcAgxpcHnQ7sTLftnhsPSuY9GSgZEi8rU5-ag6Rl-2qNeDwshwWkUS0afJVQReEbjua92Xr24aN9obbV4-EFm26ETG6VcovkdYNElFJa5ID9ciVdNVmQbXK2i2cz7u5FPoEJTb4waMnnx38q8YiuJ95u9hKj0cPHC6s6dBpXT25N4hXTqip42zURBGWUVZ4E8hJ1xMG3WJsuf3g7ouSZmOs3l5JF-4pu5lbxZVVHpNJshGLw");'></div>
+<div class="p-4">
+<h2 class="text-lg font-bold">Club de Lectura: 'Cien Años de Soledad'</h2>
+<p class="mt-2 text-sm text-white/70">Discutiremos la obra maestra de Gabriel García Márquez, explorando sus temas, personajes y estilo narrativo.</p>
+<p class="mt-2 text-xs text-white/50">18 de julio, 14:00 - 16:00</p>
+<div class="flex items-center justify-end gap-2 mt-4">
+<button class="p-2 rounded-full hover:bg-white/10">
+<span class="material-symbols-outlined">favorite_border</span>
+</button>
+<button class="p-2 rounded-full hover:bg-white/10">
+<span class="material-symbols-outlined">chat_bubble_outline</span>
+</button>
+<button class="p-2 rounded-full hover:bg-white/10">
+<span class="material-symbols-outlined">bookmark_border</span>
+</button>
+<button class="px-4 py-2 text-sm font-semibold text-white rounded-full bg-primary hover:bg-primary/90">
+                Registrarme
+              </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<nav class="fixed bottom-4 left-4 right-4 z-20">
+<div class="flex justify-around p-2 bg-black/50 backdrop-blur-xl rounded-full border border-white/10 shadow-lg">
+<a class="flex flex-col items-center justify-center w-12 h-12 gap-1 text-primary" href="#">
+<span class="material-symbols-outlined !text-2xl" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[10px] font-bold">Feed</span>
+</a>
+<a class="flex flex-col items-center justify-center w-12 h-12 gap-1 text-white/60 hover:text-primary" href="#">
+<span class="material-symbols-outlined !text-2xl">calendar_today</span>
+<span class="text-[10px] font-medium">Citas</span>
+</a>
+<a class="flex flex-col items-center justify-center w-12 h-12 gap-1 text-white/60 hover:text-primary" href="#">
+<span class="material-symbols-outlined !text-2xl">help_outline</span>
+<span class="text-[10px] font-medium">Ayudas</span>
+</a>
+<a class="flex flex-col items-center justify-center w-12 h-12 gap-1 text-white/60 hover:text-primary" href="#">
+<span class="material-symbols-outlined !text-2xl">show_chart</span>
+<span class="text-[10px] font-medium">Seguimiento</span>
+</a>
+<a class="flex flex-col items-center justify-center w-12 h-12 gap-1 text-white/60 hover:text-primary" href="#">
+<span class="material-symbols-outlined !text-2xl">sos</span>
+<span class="text-[10px] font-medium">SOS</span>
+</a>
+<a class="flex flex-col items-center justify-center w-12 h-12 gap-1 text-white/60 hover:text-primary" href="#">
+<span class="material-symbols-outlined !text-2xl">person</span>
+<span class="text-[10px] font-medium">Perfil</span>
+</a>
+</div>
+</nav>
+
+</body></html>

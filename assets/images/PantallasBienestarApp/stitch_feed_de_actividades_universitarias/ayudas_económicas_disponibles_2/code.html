@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1173d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Manrope"],
+            },
+            borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col justify-between overflow-x-hidden">
+<main class="flex-grow">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center p-4">
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-stone-900 dark:text-white">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold text-stone-900 dark:text-white pr-10">Ayudas</h1>
+</div>
+</header>
+<div class="p-4 space-y-4">
+<div class="relative">
+<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+<span class="material-symbols-outlined text-stone-500 dark:text-stone-400">search</span>
+</div>
+<input class="w-full rounded-lg border-stone-300 dark:border-stone-700 bg-background-light dark:bg-background-dark/50 py-3 pl-10 pr-4 text-stone-900 dark:text-white placeholder-stone-500 dark:placeholder-stone-400 focus:border-primary focus:ring-primary" placeholder="Buscar ayudas" type="text"/>
+</div>
+<div class="flex gap-2 overflow-x-auto pb-2 -mx-4 px-4">
+<button class="flex items-center justify-center gap-x-2 rounded-full bg-primary/10 dark:bg-primary/20 px-4 py-2 text-primary">
+<span class="text-sm font-medium">Todas</span>
+</button>
+<button class="flex items-center justify-center gap-x-2 rounded-full bg-stone-200 dark:bg-stone-800 px-4 py-2 text-stone-700 dark:text-stone-300">
+<span class="text-sm font-medium">Becas</span>
+</button>
+<button class="flex items-center justify-center gap-x-2 rounded-full bg-stone-200 dark:bg-stone-800 px-4 py-2 text-stone-700 dark:text-stone-300">
+<span class="text-sm font-medium">Préstamos</span>
+</button>
+</div>
+</div>
+<div class="space-y-4 px-4">
+<div class="rounded-lg bg-background-light dark:bg-stone-900 p-4 shadow-sm">
+<h2 class="text-base font-bold text-stone-900 dark:text-white">Beca de Excelencia</h2>
+<p class="mt-1 text-sm text-stone-600 dark:text-stone-400">Beca para estudiantes con excelencia académica.</p>
+<button class="mt-4 w-full rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white">Ver detalles</button>
+</div>
+<div class="rounded-lg bg-background-light dark:bg-stone-900 p-4 shadow-sm">
+<h2 class="text-base font-bold text-stone-900 dark:text-white">Préstamo Estudiantil</h2>
+<p class="mt-1 text-sm text-stone-600 dark:text-stone-400">Préstamo educativo con tasas de interés bajas.</p>
+<button class="mt-4 w-full rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white">Ver detalles</button>
+</div>
+<div class="rounded-lg bg-background-light dark:bg-stone-900 p-4 shadow-sm">
+<h2 class="text-base font-bold text-stone-900 dark:text-white">Fondo de Apoyo</h2>
+<p class="mt-1 text-sm text-stone-600 dark:text-stone-400">Ayuda económica para estudiantes con dificultades financieras.</p>
+<button class="mt-4 w-full rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white">Ver detalles</button>
+</div>
+<div class="rounded-lg bg-background-light dark:bg-stone-900 p-4 shadow-sm">
+<h2 class="text-base font-bold text-stone-900 dark:text-white">Beca de Investigación</h2>
+<p class="mt-1 text-sm text-stone-600 dark:text-stone-400">Beca para estudiantes de posgrado en investigación.</p>
+<button class="mt-4 w-full rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white">Ver detalles</button>
+</div>
+</div>
+</main>
+<footer class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-stone-200 dark:border-stone-800">
+<nav class="flex justify-around py-2">
+<a class="flex flex-col items-center justify-center gap-1 text-stone-500 dark:text-stone-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Feed</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-stone-500 dark:text-stone-400" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="text-xs font-medium">Citas</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+<span class="text-xs font-medium">Ayudas</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-stone-500 dark:text-stone-400" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-xs font-medium">Seguimiento</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-stone-500 dark:text-stone-400" href="#">
+<span class="material-symbols-outlined">sos</span>
+<span class="text-xs font-medium">SOS</span>
+</a>
+</nav>
+<div class="h-5 bg-transparent"></div>
+</footer>
+</div>
+
+</body></html>

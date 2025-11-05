@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestión de Actividades y Talleres</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope%3Awght%40400%3B500%3B700%3B800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1173d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              display: ["Manrope"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px"
+            },
+          },
+        },
+      };
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex h-full min-h-screen w-full flex-col">
+<header class="sticky top-0 z-10 flex h-16 shrink-0 items-center justify-between border-b border-white/10 bg-background-light/80 px-4 backdrop-blur-sm dark:bg-background-dark/80">
+<button class="flex items-center justify-center rounded-full p-2 text-black dark:text-white">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-black dark:text-white">Actividades y Talleres</h1>
+<button class="flex items-center justify-center rounded-full bg-primary p-2 text-white">
+<span class="material-symbols-outlined">add</span>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto p-4">
+<div class="space-y-6">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-500">search</span>
+<input class="w-full rounded-full border-0 bg-white/5 py-3 pl-10 pr-4 text-black ring-1 ring-inset ring-white/10 placeholder:text-gray-500 focus:ring-2 focus:ring-inset focus:ring-primary dark:bg-white/5 dark:text-white" placeholder="Buscar por nombre, fecha, tipo..." type="search"/>
+</div>
+<div class="space-y-4">
+<div class="rounded-xl bg-white/5 p-4 ring-1 ring-inset ring-white/10">
+<div class="flex items-start gap-4">
+<img alt="Taller de Yoga" class="h-20 w-20 rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhuhzaY9NMWOzDcDKl03ibYIYeigI3UtGGWIwW_sXEKETLlBVR0lN0bV54USO8qopYYIPcfnRYIziv3nrxcRSJRzXhDi5BSdIzkdeJ6Ufi-8iGN6GZ3IJCe1DsO2SBZzsWqxTdqDNZkxjCqmBzAp7DFI-fSUIKd1zmvg--874cC_WkRIeJw75eNsSNJv8H_4phV9s2yWU9sy1IG9dVwW6ZXKsaW9lgvxr-BMqMi3IMi4uOCVo3w6m8dW_6XYK2gIMpnyzS7a9Onq8"/>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h3 class="font-bold text-black dark:text-white">Taller de Yoga y Meditación</h3>
+<span class="text-xs text-green-400">Publicado</span>
+</div>
+<p class="text-sm text-gray-400">Miércoles, 15 de Mayo - 10:00 AM</p>
+<p class="mt-1 text-sm text-gray-500">Parque Central</p>
+</div>
+<button class="flex items-center justify-center p-2 text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<div class="rounded-xl bg-white/5 p-4 ring-1 ring-inset ring-white/10">
+<div class="flex items-start gap-4">
+<img alt="Torneo de Fútbol" class="h-20 w-20 rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5WRqKZBs4Xx_Qmm7hdOa88tD-Jn4XFDP7HYlYl3ugJ5lfgcOqa1R2WG6fOHhiI-AZvv0IAfrtPZZDafy14UJFUJAZXuVtsNR4a1HLlbOpr4RtdCjhTjRi5c1BlXr_hhV61ISMZRWiJqv5ZV4yge3SMHmk4In9OLBmKQ1FqrgZNEom85S-KFa1a4DtUmXW2Mu1sW3_d_z1xX7TYUHFerexTWbZWswxMXmjfZo0_5yOFO_D9VBTQNYRcakUdybjClx-fr--zXap4JQ"/>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h3 class="font-bold text-black dark:text-white">Torneo de Fútbol Sala</h3>
+<span class="text-xs text-yellow-400">Programado</span>
+</div>
+<p class="text-sm text-gray-400">Viernes, 24 de Mayo - 2:00 PM</p>
+<p class="mt-1 text-sm text-gray-500">Coliseo Universitario</p>
+</div>
+<button class="flex items-center justify-center p-2 text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<div class="rounded-xl bg-white/5 p-4 ring-1 ring-inset ring-white/10">
+<div class="flex items-start gap-4">
+<img alt="Club de Lectura" class="h-20 w-20 rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-V3dMGtPZEVWmLxlRjo1NZGO_zZyG6O3j8X4szl017XpF9oP5hCq0kpKkR8OltFLNX4L-9-hq4SnQdbrZVkWpBH6db9zIiW41waYPhVOgh8f0GeYAG129XiRTR0cx9oLzBomKG-6Jm9_84UDm_yfZu91y93T6egDcshj9ERXT9eDw4h5yqAWhTNANb1tCG15ZjSr7ZSXvYgQeKYVMLSdTIkKTDSJtUf-9cVM_9e1r6GhtTqRk5pNmj9VTncIWV2_rrQVo-H7HZNc"/>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<h3 class="font-bold text-black dark:text-white">Club de Lectura: Cien Años de Soledad</h3>
+<span class="text-xs text-red-400">Borrador</span>
+</div>
+<p class="text-sm text-gray-400">Lunes, 20 de Mayo - 4:00 PM</p>
+<p class="mt-1 text-sm text-gray-500">Biblioteca Central</p>
+</div>
+<button class="flex items-center justify-center p-2 text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<nav class="fixed inset-x-4 bottom-4 z-10 mx-auto max-w-sm rounded-full bg-background-light/80 shadow-lg ring-1 ring-black/5 backdrop-blur-sm dark:bg-background-dark/80 dark:ring-white/10">
+<div class="flex items-center justify-around px-4 py-2">
+<a class="flex flex-col items-center gap-1 p-2 text-primary" href="#">
+<span class="material-symbols-outlined">event</span>
+<span class="text-xs font-medium">Actividades</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="#">
+<span class="material-symbols-outlined">help_outline</span>
+<span class="text-xs font-medium">Ayudas</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<span class="text-xs font-medium">Notificaciones</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

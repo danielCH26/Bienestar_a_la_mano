@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope%3Awght%40400%3B500%3B700%3B800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1173d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Stitch Design</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col min-h-screen">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center justify-between p-4">
+<button class="text-gray-900 dark:text-white">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-gray-900 dark:text-white">Solicitudes de Ayudas</h1>
+<div class="w-8"></div>
+</div>
+<div class="px-4 overflow-x-auto">
+<div class="flex border-b border-gray-200 dark:border-gray-700">
+<a class="px-4 py-3 text-sm font-semibold text-center border-b-2 text-primary border-primary" href="#">Pendiente</a>
+<a class="px-4 py-3 text-sm font-semibold text-center text-gray-500 border-b-2 border-transparent dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 hover:border-gray-300 dark:hover:border-gray-600" href="#">Aprobada</a>
+<a class="px-4 py-3 text-sm font-semibold text-center text-gray-500 border-b-2 border-transparent dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 hover:border-gray-300 dark:hover:border-gray-600" href="#">Rechazada</a>
+<a class="px-4 py-3 text-sm font-semibold text-center text-gray-500 border-b-2 border-transparent dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 hover:border-gray-300 dark:hover:border-gray-600" href="#">Subsanación</a>
+</div>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto">
+<ul class="divide-y divide-gray-200 dark:divide-gray-800">
+<li class="p-4 transition-colors hover:bg-gray-100 dark:hover:bg-gray-800/50">
+<a class="flex items-center gap-4" href="#">
+<img alt="Avatar de Sofía Rodríguez" class="object-cover w-12 h-12 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvQTyYohEoS_pPI52TNlxYkBW9Kg1pcOH2Ah2MbSzbf3w0QAktiYlUYR9viGHNBT2wn4lr88IESsl12yLMOSia5AK5THyEIV8gbYdY3jSgVWDAyMJRnhummJdXtQmEZeVO66iFQ7OXmUJD93-45NiJCFghvxi99ZPLBOKgrIcj0nbfrRmo6XolyqezmZy1eg70jUaeEpxE12vKLythXZ0C7sCIrtvFpMjXtXaexBv0QN9UcsTmj4he6aQTULhsqr75s0mBuEuy318"/>
+<div class="flex-1">
+<p class="font-semibold text-gray-900 dark:text-white">Sofía Rodríguez</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Solicitud de apoyo económico</p>
+</div>
+<span class="text-gray-400 material-symbols-outlined dark:text-gray-500">chevron_right</span>
+</a>
+</li>
+<li class="p-4 transition-colors hover:bg-gray-100 dark:hover:bg-gray-800/50">
+<a class="flex items-center gap-4" href="#">
+<img alt="Avatar de Carlos Pérez" class="object-cover w-12 h-12 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpGTzZpC_VBa_WkDVYqKt0HX_j7b_OssgoLeMfHHasH5Ubd6emkab6nNqTr_yLC4XqwLY5r2prgY2Ai_lahiPRvtrFghDCwLO4R7UsuEClUjNXN9rhhwuLreoSWfDLybh-KNuNZpAeMPiD2alV-09PXHYEv-XIU52ddfSGD7-ShDLNLb4EUUm-NX_-vd3Uh8KuSMC8tQEof5KgneT-zaDMkgB2_DIsQ8A0dr53vHfrZDNM5J2AjptN2sNdyWFUrgM4i6Nz1MiF6Yo"/>
+<div class="flex-1">
+<p class="font-semibold text-gray-900 dark:text-white">Carlos Pérez</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Solicitud de apoyo económico</p>
+</div>
+<span class="text-gray-400 material-symbols-outlined dark:text-gray-500">chevron_right</span>
+</a>
+</li>
+<li class="p-4 transition-colors hover:bg-gray-100 dark:hover:bg-gray-800/50">
+<a class="flex items-center gap-4" href="#">
+<img alt="Avatar de Ana García" class="object-cover w-12 h-12 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-NTp15wGLvVuCTp6kpVbgORPAGsP0cE-mGY8Z_a071qOKzKxwNRS23EuJ-VOS2MmJXYdnC1pZOm3u6pnNrubnyc8V-k-o8OFCktJKSZuu2Ph-IzkGwr_Hp6D21-e3n-HSN7_tg2GbKkWcg0_nSidPv-O90urVRpTDxKNd5lIZgBe7LlNB9TVsBWXTFMcPfyTrN_MtGKE0INAREaTlnOf2dqvTFZUT61HQNQNSvkHbo_e8sfmja1D8djhhyyg4tvBE7izldA8SIuE"/>
+<div class="flex-1">
+<p class="font-semibold text-gray-900 dark:text-white">Ana García</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Solicitud de apoyo económico</p>
+</div>
+<span class="text-gray-400 material-symbols-outlined dark:text-gray-500">chevron_right</span>
+</a>
+</li>
+<li class="p-4 transition-colors hover:bg-gray-100 dark:hover:bg-gray-800/50">
+<a class="flex items-center gap-4" href="#">
+<img alt="Avatar de Luis Martínez" class="object-cover w-12 h-12 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD97E4P_iXTEcTnEsj0uDqMNG80pMe4P_YTZI5PKSglNGt0y_amqFWQeCGuXAPm5c2DhzbnFYN65WeNpfZkBOlkjxAUlrK-VbtsATG5hq8cmq4Bhok6ty1sMaVeu6HEDiDJv-8RZ2QV1wWzhxrsh9YJNA-UNShwERt84GRbTAQDQ5ktQ2tQRDJzqYtg177Q0528rovlq_7YsaCMm3vOaqkjd1YgpZTMTUpLJf9Oco_V1ZruqtgXlRe5E46B4NS6u4dSrXZk2PTeHFk"/>
+<div class="flex-1">
+<p class="font-semibold text-gray-900 dark:text-white">Luis Martínez</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Solicitud de apoyo económico</p>
+</div>
+<span class="text-gray-400 material-symbols-outlined dark:text-gray-500">chevron_right</span>
+</a>
+</li>
+</ul>
+</main>
+<nav class="fixed bottom-4 left-1/2 -translate-x-1/2 w-[calc(100%-2rem)] max-w-sm">
+<div class="flex justify-around p-2 bg-gray-200/70 dark:bg-gray-900/70 backdrop-blur-lg rounded-full shadow-lg border border-gray-300/50 dark:border-gray-700/50">
+<a class="flex flex-col items-center justify-center w-16 h-12 gap-1 text-gray-600 transition-colors rounded-full dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<p class="text-xs font-medium">Actividades</p>
+</a>
+<a class="flex flex-col items-center justify-center w-16 h-12 gap-1 transition-colors rounded-full text-white bg-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+<p class="text-xs font-medium">Ayudas</p>
+</a>
+<a class="flex flex-col items-center justify-center w-16 h-12 gap-1 text-gray-600 transition-colors rounded-full dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<p class="text-xs font-medium">Alertas</p>
+</a>
+</div>
+</nav>
+</div>
+
+</body></html>

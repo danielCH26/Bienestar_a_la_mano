@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notas de Sesión</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope:wght@400;500;700;800&amp;family=Noto+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1173d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                        "foreground-light": "#101922",
+                        "foreground-dark": "#f6f7f8",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1b2734",
+                        "muted-light": "#6b7280",
+                        "muted-dark": "#9ca3af"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+         .floating-nav {
+            position: fixed;
+            bottom: 1.5rem;left: 50%;
+            transform: translateX(-50%);
+            width: calc(100% - 2rem);max-width: 480px;z-index: 50;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-foreground-light dark:text-foreground-dark">
+<div class="relative w-full min-h-screen flex flex-col">
+<header class="p-4 flex items-center justify-between sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm z-40">
+<button class="p-2 rounded-full hover:bg-surface-light dark:hover:bg-surface-dark">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-bold">Notas</h1>
+<div class="w-10"></div> 
+</header>
+<main class="flex-grow p-4 space-y-6 pb-32">
+<div class="space-y-2">
+<label class="font-medium text-muted-light dark:text-muted-dark" for="appointment-select">Cita</label>
+<div class="relative">
+<select class="form-select w-full appearance-none bg-surface-light dark:bg-surface-dark border-none rounded-lg h-14 pl-4 pr-10 text-base focus:ring-2 focus:ring-primary" id="appointment-select">
+<option>Seleccionar cita</option>
+<option>Cita con Ana Pérez - 10/07/2024</option>
+<option>Cita con Carlos Ruíz - 08/07/2024</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-muted-light dark:text-muted-dark">expand_more</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-medium text-muted-light dark:text-muted-dark" for="session-notes">Notas de la sesión</label>
+<textarea class="form-textarea w-full bg-surface-light dark:bg-surface-dark border-none rounded-lg min-h-[200px] p-4 text-base focus:ring-2 focus:ring-primary" id="session-notes" placeholder="Añadir notas detalladas de la sesión..."></textarea>
+</div>
+<div class="space-y-4">
+<h2 class="text-lg font-bold">Recomendaciones</h2>
+<button class="w-full flex items-center justify-between p-4 bg-surface-light dark:bg-surface-dark rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+<span class="font-medium">Adjuntar recomendaciones</span>
+<span class="material-symbols-outlined text-primary">add_circle</span>
+</button>
+</div>
+<button class="w-full bg-primary text-white font-bold py-4 rounded-lg hover:bg-primary/90 transition-colors">
+                Guardar Notas
+            </button>
+</main>
+<nav class="floating-nav">
+<div class="flex items-center justify-around bg-surface-light/80 dark:bg-surface-dark/80 backdrop-blur-lg rounded-full p-2 shadow-lg border border-white/10">
+<a class="flex flex-col items-center justify-center gap-1 p-2 rounded-full w-20 text-muted-light dark:text-muted-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="text-xs font-medium">Calendario</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 p-2 rounded-full w-20 text-muted-light dark:text-muted-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">cases</span>
+<span class="text-xs font-medium">Citas</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 p-2 rounded-full w-20 bg-primary/20 text-primary" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="text-xs font-bold">Notas</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 p-2 rounded-full w-20 text-muted-light dark:text-muted-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="text-xs font-medium">Estudiantes</span>
+</a>
+</div>
+</nav>
+</div>
+
+</body></html>

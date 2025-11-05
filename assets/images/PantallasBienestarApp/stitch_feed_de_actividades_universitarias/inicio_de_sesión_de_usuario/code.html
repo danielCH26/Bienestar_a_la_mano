@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1173d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+              "foreground-light": "#101922",
+              "foreground-dark": "#f6f7f8",
+              "card-light": "#ffffff",
+              "card-dark": "#1b2734",
+              "muted-light": "#6b7280",
+              "muted-dark": "#9ca3af",
+              "border-light": "#e5e7eb",
+              "border-dark": "#374151"
+            },
+            fontFamily: {
+              "display": ["Manrope"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-foreground-light dark:text-foreground-dark">
+<div class="flex flex-col h-screen">
+<header class="flex items-center p-4">
+<button class="text-foreground-light dark:text-foreground-dark">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path></svg>
+</button>
+</header>
+<main class="flex-grow flex flex-col justify-center px-6">
+<div class="text-center mb-10">
+<h1 class="text-3xl font-bold">Iniciar Sesión</h1>
+<p class="text-muted-light dark:text-muted-dark mt-2">Bienvenido de nuevo</p>
+</div>
+<div class="space-y-6">
+<div class="relative">
+<input class="w-full h-14 bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark rounded-lg px-4 text-foreground-light dark:text-foreground-dark placeholder-muted-light dark:placeholder-muted-dark focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Correo electrónico o nombre de usuario" type="text"/>
+</div>
+<div class="relative">
+<input class="w-full h-14 bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark rounded-lg px-4 text-foreground-light dark:text-foreground-dark placeholder-muted-light dark:placeholder-muted-dark focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Contraseña" type="password"/>
+</div>
+</div>
+<div class="mt-6 text-center">
+<a class="text-sm text-primary font-semibold" href="#">¿Olvidaste tu contraseña?</a>
+</div>
+<div class="mt-8">
+<button class="w-full bg-primary text-white font-bold h-14 rounded-lg flex items-center justify-center text-base">
+            Iniciar Sesión
+          </button>
+</div>
+</main>
+<footer class="p-6">
+</footer>
+</div>
+
+</body></html>
